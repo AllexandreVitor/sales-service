@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "build": "echo \"Build concluído com sucesso\"",
     "test": "jest",
+    "lint": "eslint .",
     "start": "node index.js"
   },
   "keywords": [],
